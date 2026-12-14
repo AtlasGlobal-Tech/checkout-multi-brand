@@ -1,7 +1,7 @@
 # Status · 2026-12-14
 
-Implemented: allowlisted brands, opaque capability parsing, sandbox contract validation, safe DOM, BRL display, polling and terminal/error states, static build and local preview.
+Implemented: allowlisted brands, capability parsing, sandbox contract validation, safe DOM, amount/state display, polling, terminal/error states, static build and loopback preview.
 
-Validation: two contract tests and static build passed locally on Node 24. Browser/mobile/accessibility acceptance has not yet been executed. CI is prepared.
+Validation: two contract tests and static build passed locally and in [GitHub CI](https://github.com/AtlasGlobal-Tech/checkout-multi-brand/actions/runs/49242282709). Browser/mobile/accessibility acceptance remains pending: execution computer became unavailable before visual inspection.
 
-Not implemented: payable PIX/QR, payer form, public charge creation, live mode, expiry timer or real provider. Local API origin and CSP need review before external preview. No deployment performed.
+No payable PIX/QR, payer form, public creation, live mode, expiry timer or real provider. API origin/CSP need review before external preview. No deployment performed.
