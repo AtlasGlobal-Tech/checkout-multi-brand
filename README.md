@@ -1,6 +1,8 @@
-# Multi-brand Checkout
+# AtlasCore — Multi-brand Checkout
 
-Responsive static sandbox session viewer for Atlas brands. It displays engine amount/state with an opaque token and no merchant credential.
+**Product target:** first-party hosted checkout for PagarPix and other authorized applications/merchants integrating AtlasCore APIs. Maintain one brandable presentation layer; the AtlasCore Engine owns payment authorization, routing and authoritative state. XPAY Checkout remains independent. See [product direction and integration stages](docs/PRODUCT.md).
+
+**Current implementation:** responsive static sandbox session viewer for Atlas brands. It displays engine amount/state with an opaque token and no merchant credential.
 
 ```powershell
 npm test
