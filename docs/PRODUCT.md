@@ -11,6 +11,8 @@
 
 ## Proposed experience
 
+Product direction clarified by the owner: a clean, modern and neutral checkout, displaying only payment methods permitted by the originating authenticated application and session. Merchant logo and authorized identity can personalize the presentation without changing its layout or authorization. For an approved PIX charge, the intended UX presents the actual server-issued QR code and PIX copy-and-paste string, with clear value, status and expiry; current sandbox continues to reject payable instructions. Hosted store checkout and shared payment link use the same component. Detailed visual design and implementation are deferred until the rest of the ecosystem is aligned.
+
 One maintained frontend with per-authorized-brand visual identity, compact responsive layout, amount/currency/reference, allowed methods, clear pending/terminal states, expiry and retry behaviour, accessible copy actions, and localization as required. Display only server-authorized payment instructions. Hosted redirect/payment-link integration first; embedding or SDK later, separately scoped.
 
 ## Responsibility boundaries
